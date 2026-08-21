@@ -26,7 +26,7 @@ export const DOCTOR_PROFILE: DoctorProfile = {
   languages: ['English', 'Hindi'],
   registration: '82225 - MCIM, 2016',
   bio: 'Dr. Pranesh Patil brings compassionate clinical expertise, personalized assessment, and dedicated care to patients in Dockyard Road and South Mumbai. With qualifications in General Medicine from MUHS Nashik and specialized practice in Cosmetology, he focuses on holistic diagnosis and attentive individual treatment plans.',
-  image: '/IMG_20260821_182912.jpg',
+  image: './IMG_20260821_182912.jpg',
 };
 
 export const CLINIC_SERVICES: ServiceItem[] = [
